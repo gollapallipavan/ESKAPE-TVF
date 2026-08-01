@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eskape-tvf"
+version = "0.1.0"
+description = "ESKAPE-TVF: reconstructed pipeline for mapping the ESKAPE pathogen vulnerabilome"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Your Name" }]
+keywords = ["bioinformatics", "ESKAPE", "drug-target", "pfam", "blastp", "xgboost", "STRING"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "biopython>=1.83",
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "scikit-learn>=1.4",
+  "xgboost>=2.0",
+  "shap>=0.45",
+  "networkx>=3.2",
+  "matplotlib>=3.8",
+  "requests>=2.31",
+  "snakemake>=7.32",
+  "click>=8.1",
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+eskape-tvf = "eskape_tvf.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+eskape_tvf = ["pipeline/*.py"]

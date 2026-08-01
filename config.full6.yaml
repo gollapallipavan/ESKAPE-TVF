@@ -1,0 +1,39 @@
+# config.full6.yaml -- TEMPLATE for a real, full six-genome ESKAPE-TVF run
+# (Manuscript Methods 2.1). Not runnable as-is: fasta_dir/pfam_tsv_dir must
+# contain <genome>_hypothetical.faa / <genome>_interproscan_pfam.tsv for
+# every genome below (from the RefSeq assemblies listed in README.md), and
+# ttd_db/human_db must point at real local BLAST+ databases.
+genomes: [E_faecium, S_aureus, K_pneumoniae, A_baumannii, P_aeruginosa, Enterobacter]
+
+# RefSeq assemblies used for each label (Methods 2.1), for reference only
+# (not read by the Snakefile -- fetch/annotate these yourself):
+#   E_faecium     Enterococcus faecium ATCC 700221     GCF_000174395.2
+#   S_aureus      Staphylococcus aureus MRSA252         GCF_000011505.1
+#   K_pneumoniae  Klebsiella pneumoniae NTUH-K2044      GCF_000009885.1
+#   A_baumannii   Acinetobacter baumannii ACICU         GCF_000369185.1
+#   P_aeruginosa  Pseudomonas aeruginosa PAO1            GCF_000006765.1
+#   Enterobacter  Enterobacter cloacae ATCC 13047       GCF_000016545.1
+
+fasta_dir: /data/eskape_tvf/hypothetical_faa
+pfam_tsv_dir: /data/eskape_tvf/interproscan_pfam
+ttd_db: /data/blastdb/TTD_protein_db
+human_db: /data/blastdb/human_proteome_db
+human_fasta: /data/UP000005640_human.fasta
+training_csv: /data/eskape_tvf/DEG_OGEE_training_set.csv
+
+# NOTE (Limitations 4.4/4.6): the ML training set (training_csv above) only
+# has labelled essential-gene data for S_aureus, K_pneumoniae, and
+# P_aeruginosa. Scoring E_faecium, A_baumannii, or Enterobacter with the
+# resulting model is cross-organism extrapolation -- ml_essentiality_scoring.py
+# prints a warning for these three genomes; it does not block the run.
+taxon_ids:
+  E_faecium: 1352
+  S_aureus: 1280
+  K_pneumoniae: 573
+  A_baumannii: 470
+  P_aeruginosa: 287
+  Enterobacter: 550
+
+structure_csv: /data/eskape_tvf/alphafold_plddt_summary.csv
+benchmark_csv: /data/eskape_tvf/Table4_benchmark.csv
+outdir: /data/eskape_tvf/results

@@ -1,0 +1,17 @@
+# config.yaml -- SMOKE-TEST config (single genome, synthetic data in test_data/).
+# For the full six-genome ESKAPE-TVF run described in the manuscript
+# (Methods 2.1), use config.full6.yaml as a template and point fasta_dir /
+# pfam_tsv_dir / ttd_db / human_db at real InterProScan/BLAST+ outputs and
+# databases -- see README.md "The six ESKAPE reference genomes".
+genomes: [S_aureus]
+fasta_dir: test_data
+pfam_tsv_dir: test_data
+ttd_db: /fake/ttd_db
+human_db: /fake/human_db
+human_fasta: ""
+training_csv: test_data/mock_training_set.csv
+taxon_ids:
+  S_aureus: 1280
+structure_csv: ""
+benchmark_csv: ""
+outdir: test_data/snakemake_out

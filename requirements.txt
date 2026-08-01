@@ -1,0 +1,19 @@
+# requirements.txt -- Python dependencies for the ESKAPE-TVF
+# reconstructed pipeline scripts (S1-S9).
+#
+# Non-pip external dependencies (must be installed/available on PATH
+# separately -- see README.md):
+#   - NCBI BLAST+ v2.14   (blastp, makeblastdb)      -- Scripts S3, S6
+#   - InterProScan v5.74-105.0 (interproscan.sh)      -- upstream of Script S1
+#   - Snakemake >= 7 (also listed below via pip)      -- Script S9
+
+biopython>=1.83
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+xgboost>=2.0
+shap>=0.45
+networkx>=3.2
+matplotlib>=3.8
+requests>=2.31
+snakemake>=7.32

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# pytest
+.pytest_cache/
+
+# Pipeline scratch output (never commit run results)
+out/
+test_data/snakemake_out/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Snakemake
+.snakemake/
