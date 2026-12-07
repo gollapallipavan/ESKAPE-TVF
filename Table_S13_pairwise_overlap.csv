@@ -1,0 +1,5 @@
+Comparator,Shared_with_TVF,Precision_shared,TVF_only,Precision_TVF_only,Comparator_only,Precision_comparator_only,Jaccard
+ESKAPE-DVTD,37,0.757,43,0.674,43,0.186,0.301
+TarPred,41,0.683,39,0.744,39,0.205,0.345
+TargetMine,41,0.634,39,0.795,39,0.128,0.345
+BV-BRC/PathogenDB,40,0.75,40,0.675,40,0.225,0.333

@@ -1,0 +1,5 @@
+Removed_data_type,AUPRC_3type,AUPRC_full,Delta_AUPRC,Delta_F1,Pct_of_full_AUPRC
+Domain architecture / DVI,0.683,0.886,0.203,0.144,77.1
+PPI network (STRING),0.749,0.886,0.137,0.097,84.5
+Homology (TTD + human proteome),0.756,0.886,0.13,0.092,85.3
+Structure (AlphaFold2),0.786,0.886,0.1,0.071,88.7

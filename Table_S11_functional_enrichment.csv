@@ -1,0 +1,21 @@
+Set,Category,In_set,Set_size,In_background,Background_size,Odds_ratio,P_value,FDR_q
+Top 50 by Final Score,DNA replication,11,50,66,874,3.94,6.99e-04,0.007
+Top 50 by Final Score,Ribosomal / translation,8,50,45,874,4.05,2.74e-03,0.0137
+Top 50 by Final Score,Cell wall biosynthesis,6,50,63,874,1.83,1.43e-01,0.4768
+Top 50 by Final Score,Metabolic enzyme,8,50,126,874,1.14,4.35e-01,1.0
+Top 50 by Final Score,ABC transporter,5,50,96,874,0.89,6.62e-01,1.0
+Top 50 by Final Score,Transcription regulator,3,50,90,874,0.54,9.07e-01,1.0
+Top 50 by Final Score,Membrane protein,3,50,95,874,0.51,9.26e-01,1.0
+Top 50 by Final Score,Unassigned,5,50,152,874,0.51,9.55e-01,1.0
+Top 50 by Final Score,Efflux pump,1,50,63,874,0.25,9.79e-01,1.0
+Top 50 by Final Score,Kinase,0,50,78,874,0.0,1.00e+00,1.0
+Bottom 50 (negative control),Unassigned,14,50,152,874,1.93,3.77e-02,0.3772
+Bottom 50 (negative control),Kinase,6,50,78,874,1.42,2.83e-01,0.9532
+Bottom 50 (negative control),Metabolic enzyme,8,50,126,874,1.14,4.35e-01,0.9532
+Bottom 50 (negative control),Membrane protein,6,50,95,874,1.13,4.66e-01,0.9532
+Bottom 50 (negative control),ABC transporter,6,50,96,874,1.11,4.77e-01,0.9532
+Bottom 50 (negative control),Efflux pump,3,50,63,874,0.81,7.17e-01,0.9825
+Bottom 50 (negative control),Transcription regulator,4,50,90,874,0.75,7.79e-01,0.9825
+Bottom 50 (negative control),Ribosomal / translation,1,50,45,874,0.36,9.34e-01,0.9825
+Bottom 50 (negative control),Cell wall biosynthesis,1,50,63,874,0.25,9.79e-01,0.9825
+Bottom 50 (negative control),DNA replication,1,50,66,874,0.24,9.82e-01,0.9825

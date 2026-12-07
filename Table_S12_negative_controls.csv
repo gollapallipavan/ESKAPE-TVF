@@ -1,0 +1,5 @@
+Set,N,Reference_essential,Fraction_essential,Background_fraction,Odds_ratio,P_value
+Top 50 (ESKAPE-TVF ranking),50,44,0.88,0.391,12.94,2.31e-13
+Top 100 (ESKAPE-TVF ranking),100,90,0.9,0.391,18.64,2.27e-29
+Bottom 50 (negative control 1: lowest-ranked),50,2,0.04,0.391,0.06,1.00e+00
+Top 50 from 100 randomised-feature runs (negative control 2),50,19,0.382,0.391,0.96,1.80e-01

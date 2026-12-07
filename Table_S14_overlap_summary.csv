@@ -1,0 +1,5 @@
+Prediction_set,N,Fraction_reference_essential
+ESKAPE-TVF only (vs union of all comparators),12,0.75
+Shared (TVF and >=1 comparator),68,0.706
+Comparators only (no TVF),95,0.211
+Union of all methods,175,0.44

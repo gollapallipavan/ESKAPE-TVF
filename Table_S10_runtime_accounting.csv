@@ -1,0 +1,13 @@
+Component,Runtime_min,Counted_in_total
+"Stages 1-5 (ESKAPE-DVTD foundation, 6 genomes, 8 threads)",118.0,Yes
+Model selection: XGBoost (10-fold CV),14.2,Yes
+Model selection: Random Forest (10-fold CV),22.4,Yes
+Model selection: Neural Network (10-fold CV),31.1,Yes
+Model selection: SVM (RBF) (10-fold CV),18.3,Yes
+Model selection: LASSO (10-fold CV),3.6,Yes
+Module 1 scoring (production XGBoost),6.4,Yes
+Module 2 PPI (STRING API + NetworkX),11.7,Yes
+Module 3 host-selectivity BLASTp,9.8,Yes
+Module 4 AlphaFold2 retrieval + pLDDT/PAE parsing,14.6,Yes
+Composite scoring + report generation,2.5,Yes
+"TOTAL (all classifiers evaluated, as required for model selection)",252.6,-
